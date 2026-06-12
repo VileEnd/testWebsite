@@ -1,0 +1,107 @@
+{
+  "nav": {
+    "news": "Aktuelles",
+    "about": "Über uns",
+    "history": "Geschichte",
+    "products": "Sortiment",
+    "press": "Presse",
+    "contact": "Kontakt"
+  },
+  "hero": {
+    "eyebrow": "Voltastraße 48 · Nürnberger Südstadt",
+    "title1": "Einer der letzten",
+    "title2": "Tante-Emma-Läden",
+    "title3": "Nürnbergs.",
+    "sub": "Familienbetrieb in dritter Generation seit 1934. Regionales Obst und Gemüse, Frischetheke, immer etwas Neues zu entdecken – und Beratung, die ihren Namen verdient.",
+    "ctaNews": "Was gibt's Neues?",
+    "ctaHours": "Öffnungszeiten"
+  },
+  "hours": {
+    "title": "Öffnungszeiten",
+    "r1d": "Mo · Di · Do",
+    "r1t": "9:00–13:30 · 15:00–18:30",
+    "r2d": "Mi",
+    "r2t": "9:00–13:30",
+    "r3d": "Fr",
+    "r3t": "9:00–18:30",
+    "r4d": "Sa",
+    "r4t": "9:00–12:30",
+    "dhl": "+ DHL- &amp; DPD-Paketshop im Laden",
+    "r5d": "So",
+    "r5t": "geschlossen"
+  },
+  "news": {
+    "title": "Aktuelles aus dem Laden",
+    "intro": "Was diese Woche frisch reinkommt, geänderte Zeiten, kleine Neuigkeiten – handgeschrieben wie unsere Preisschilder, nur digital.",
+    "loading": "Neuigkeiten werden geladen …",
+    "empty": "Gerade keine Neuigkeiten – im Laden gibt es trotzdem jeden Tag etwas Frisches.",
+    "error": "Die Neuigkeiten konnten gerade nicht geladen werden – schauen Sie einfach im Laden vorbei!",
+    "more": "Weiterlesen"
+  },
+  "about": {
+    "title": "Über uns",
+    "p1": "Zwei schmale Gänge, handgeschriebene Preisschilder, eine gelb-weiß gestreifte Markise – und mittendrin Ursula Höhn. Sie führt den Laden in der Voltastraße in dritter Generation und steht jeden Tag selbst hinter der Theke.",
+    "p2": "Mehrmals pro Woche fährt sie frühmorgens zum Großmarkt und zu regionalen Bauern, vergleicht, probiert und kauft nur, was sie selbst überzeugt. Deshalb wechselt unser Obst- und Gemüseangebot mit den Jahreszeiten – und deshalb können wir zu fast allem sagen, woher es kommt. Und wer etwas Unbekanntes mitnimmt, bekommt die Tipps und Tricks zur Zubereitung gleich dazu.",
+    "quote": "„Der Laden ist schon ein Lebenstraum von mir.“",
+    "quoteSrc": "Ursula Höhn, Nürnberger Nachrichten",
+    "f1t": "Seit 1934",
+    "f1": "Familienbetrieb in dritter Generation",
+    "f2t": "Regional",
+    "f2": "Obst & Gemüse vom Großmarkt und von Bauern aus der Region",
+    "f3t": "Persönlich",
+    "f3": "Beratung, Vorbestellung und Lieferservice in der Nachbarschaft"
+  },
+  "history": {
+    "title": "Unsere Geschichte",
+    "intro": "Drei Generationen, eine Straße, ein Laden.",
+    "e1t": "Das Milchgeschäft",
+    "e1": "Ursula Höhns Großvater eröffnet in der Voltastraße ein kleines Milchgeschäft – der Anfang von allem.",
+    "e2y": "Nachkriegszeit",
+    "e2t": "Der Laden wächst",
+    "e2": "Die Familie erweitert das Geschäft: Neben frischen Lebensmitteln gibt es nun auch Zeitschriften, Hygieneartikel und Getränke.",
+    "e3t": "Dritte Generation",
+    "e3": "Ursula Höhn übernimmt den Laden. Schon als Kind begleitete sie ihren Vater auf den Markt – „Ich durfte alles probieren.“",
+    "e4y": "Heute",
+    "e4t": "Wie David gegen Goliath",
+    "e4": "Zwischen Discountern behauptet sich der Laden mit dem, was kein Algorithmus kann: Frische, Flexibilität und einem offenen Ohr für die Nachbarschaft."
+  },
+  "products": {
+    "title": "Unser Sortiment",
+    "intro": "Klein im Quadratmeter, groß in der Auswahl. Und was wir nicht da haben, besorgen wir.",
+    "c1t": "Obst & Gemüse",
+    "c1": "Regional und saisonal, täglich wechselnd: im Winter Grünkohl, Kürbis und fränkische Kartoffeln, im Sommer Erdbeeren – dazu Besonderheiten wie Cime di Rapa und Palmkohl.",
+    "c2t": "Frischetheke",
+    "c2": "Käse und Wurst von zwei Metzgereien, einmal pro Woche frischer Fisch. Geflügel und Wild zu Feiertagen auf Vorbestellung.",
+    "c3t": "Brot & Bio",
+    "c3": "Frisches Sauerteigbrot aus einer Bäckerei, die noch alles selbst bäckt, dazu Bio-Molkereiprodukte und Tipo-00-Mehl für Pasta-Fans.",
+    "c4t": "Entdeckungen",
+    "c4": "Hier liegt immer etwas, das Sie noch nicht kennen – seltene Früchte und Gemüse aus aller Welt. Das Wichtigste gibt es gratis dazu: Wissen, Tipps und Tricks zur Zubereitung.",
+    "c5t": "Drumherum",
+    "c5": "Zeitschriften (auch fremdsprachige), Reinigungsmittel, Geschenkpapier – das ganze nachbarschaftliche Sortiment eines echten Tante-Emma-Ladens.",
+    "c6t": "Service",
+    "c6": "DHL- &amp; DPD-Paketshop, Vorbestellung von Frischware und Lieferservice in der näheren Umgebung – auf Wunsch zur vereinbarten Uhrzeit."
+  },
+  "press": {
+    "title": "Presse & Stimmen",
+    "intro": "Was Zeitung und Nachbarschaft über den Laden sagen.",
+    "q1": "„Wie David gegen Goliath: ‚Tante-Emma-Laden‘ trotzt Discountern“",
+    "read": "Artikel lesen →",
+    "rating": "bei 61 Google-Bewertungen",
+    "gsrc": "Google-Rezension",
+    "v1": "„Wenn ich dort einkaufe, fühle ich mich wie im Urlaub in Spanien – nur von dort kenne ich diese kleinen Läden noch. :D“",
+    "v2": "„Frau Höhn weiß über jedes ihrer Produkte Bescheid. Nicht nur oberflächlich.“",
+    "v3": "„Eine der letzten Bastionen des freundlichen Einkaufens in der Nürnberger Südstadt.“",
+    "v4": "„Frau Höhn ist eine Perle in der Südstadt. Der letzte Tante-Emma-Laden mit einem super großen Angebot an Gemüse und Obst zu absolut moderaten Preisen.“",
+    "v5": "„Ausgezeichneter Service – und man entdeckt immer wieder neue Produkte.“",
+    "v6": "„Geh zu Höhn und freu dich schön!“"
+  },
+  "contact": {
+    "title": "Kontakt & Anfahrt",
+    "hoursLine": "Mo, Di, Do: 9:00–13:30 &amp; 15:00–18:30 · Mi: 9:00–13:30 · Fr: 9:00–18:30 · Sa: 9:00–12:30 · So geschlossen",
+    "note": "DHL- und DPD-Paketshop im Laden – Abgabe und Abholung zu den Ladenöffnungszeiten.",
+    "mapLink": "Größere Karte öffnen"
+  },
+  "footer": {
+    "tagline": "Familienbetrieb in dritter Generation seit 1934."
+  }
+}

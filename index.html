@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Feinkost Höhn – Tante-Emma-Laden in Nürnberg seit 1934</title>
+  <meta name="description" content="Feinkost Höhn in der Nürnberger Südstadt: regionales Obst & Gemüse, Frischetheke, seltene Früchte zum Entdecken und DHL- & DPD-Paketshop. Familienbetrieb in dritter Generation seit 1934.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Karla:ital,wght@0,400;0,500;0,700;1,400&family=Caveat:wght@500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="icon" href="assets/logo.png">
+</head>
+<body>
+
+  <!-- Kopfbereich mit Markise -->
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="#" class="brand">
+        <img src="assets/logo.png" alt="Feinkost Höhn Logo" class="brand-logo">
+      </a>
+      <nav class="main-nav" id="mainNav">
+        <a href="#aktuelles" data-i18n="nav.news">Aktuelles</a>
+        <a href="#ueber-uns" data-i18n="nav.about">Über uns</a>
+        <a href="#geschichte" data-i18n="nav.history">Geschichte</a>
+        <a href="#sortiment" data-i18n="nav.products">Sortiment</a>
+        <a href="#presse" data-i18n="nav.press">Presse</a>
+        <a href="#kontakt" data-i18n="nav.contact">Kontakt</a>
+      </nav>
+      <div class="header-actions">
+        <button class="lang-toggle" id="langToggle" aria-label="Sprache wechseln / switch language">EN</button>
+        <button class="nav-burger" id="navBurger" aria-label="Menü öffnen">☰</button>
+      </div>
+    </div>
+    <div class="awning" aria-hidden="true"></div>
+  </header>
+
+  <main>
+
+    <!-- Hero -->
+    <section class="hero">
+      <div class="hero-inner">
+        <p class="hand-note" data-i18n="hero.eyebrow">Voltastraße 48 · Nürnberger Südstadt</p>
+        <h1>
+          <span data-i18n="hero.title1">Einer der letzten</span><br>
+          <span class="hl" data-i18n="hero.title2">Tante-Emma-Läden</span><br>
+          <span data-i18n="hero.title3">Nürnbergs.</span>
+        </h1>
+        <p class="hero-sub" data-i18n="hero.sub">
+          Familienbetrieb in dritter Generation seit 1934. Regionales Obst und Gemüse,
+          Frischetheke, immer etwas Neues zu entdecken – und Beratung, die ihren Namen verdient.
+        </p>
+        <div class="hero-cta">
+          <a class="btn btn-dark" href="#aktuelles" data-i18n="hero.ctaNews">Was gibt's Neues?</a>
+          <a class="btn btn-outline" href="#kontakt" data-i18n="hero.ctaHours">Öffnungszeiten</a>
+        </div>
+      </div>
+
+      <!-- Preisschild-Karte: Öffnungszeiten -->
+      <aside class="price-tag hours-tag" aria-label="Öffnungszeiten">
+        <span class="tape" aria-hidden="true"></span>
+        <h3 data-i18n="hours.title">Öffnungszeiten</h3>
+        <dl>
+          <div><dt data-i18n="hours.r1d">Mo · Di · Do</dt><dd data-i18n="hours.r1t">9:00–13:30 · 15:00–18:30</dd></div>
+          <div><dt data-i18n="hours.r2d">Mi</dt><dd data-i18n="hours.r2t">9:00–13:30</dd></div>
+          <div><dt data-i18n="hours.r3d">Fr</dt><dd data-i18n="hours.r3t">9:00–18:30</dd></div>
+          <div><dt data-i18n="hours.r4d">Sa</dt><dd data-i18n="hours.r4t">9:00–12:30</dd></div>
+          <div><dt data-i18n="hours.r5d">So</dt><dd data-i18n="hours.r5t">geschlossen</dd></div>
+        </dl>
+        <p class="tag-foot" data-i18n="hours.dhl">+ DHL- & DPD-Paketshop im Laden</p>
+      </aside>
+    </section>
+
+    <!-- Aktuelles / News -->
+    <section id="aktuelles" class="section">
+      <div class="section-head">
+        <h2 data-i18n="news.title">Aktuelles aus dem Laden</h2>
+        <p data-i18n="news.intro">Was diese Woche frisch reinkommt, geänderte Zeiten, kleine Neuigkeiten – handgeschrieben wie unsere Preisschilder, nur digital.</p>
+      </div>
+      <div class="news-grid" id="newsGrid">
+        <p class="news-loading" data-i18n="news.loading">Neuigkeiten werden geladen …</p>
+      </div>
+    </section>
+
+    <!-- Über uns -->
+    <section id="ueber-uns" class="section section-paper">
+      <div class="split">
+        <div>
+          <h2 data-i18n="about.title">Über uns</h2>
+          <p data-i18n="about.p1">
+            Zwei schmale Gänge, handgeschriebene Preisschilder, eine gelb-weiß gestreifte Markise –
+            und mittendrin Ursula Höhn. Sie führt den Laden in der Voltastraße in dritter Generation
+            und steht jeden Tag selbst hinter der Theke.
+          </p>
+          <p data-i18n="about.p2">
+            Mehrmals pro Woche fährt sie frühmorgens zum Großmarkt und zu regionalen Bauern,
+            vergleicht, probiert und kauft nur, was sie selbst überzeugt. Deshalb wechselt unser
+            Obst- und Gemüseangebot mit den Jahreszeiten – und deshalb können wir zu fast allem
+            sagen, woher es kommt. Und wer etwas Unbekanntes mitnimmt, bekommt die Tipps und
+            Tricks zur Zubereitung gleich dazu.
+          </p>
+          <blockquote class="quote">
+            <p data-i18n="about.quote">„Der Laden ist schon ein Lebenstraum von mir."</p>
+            <cite data-i18n="about.quoteSrc">Ursula Höhn, Nürnberger Nachrichten</cite>
+          </blockquote>
+        </div>
+        <ul class="fact-tags">
+          <li class="price-tag small"><span class="tape" aria-hidden="true"></span><strong data-i18n="about.f1t">Seit 1934</strong><span data-i18n="about.f1">Familienbetrieb in dritter Generation</span></li>
+          <li class="price-tag small"><span class="tape" aria-hidden="true"></span><strong data-i18n="about.f2t">Regional</strong><span data-i18n="about.f2">Obst & Gemüse vom Großmarkt und von Bauern aus der Region</span></li>
+          <li class="price-tag small"><span class="tape" aria-hidden="true"></span><strong data-i18n="about.f3t">Persönlich</strong><span data-i18n="about.f3">Beratung, Vorbestellung und Lieferservice in der Nachbarschaft</span></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Geschichte -->
+    <section id="geschichte" class="section">
+      <div class="section-head">
+        <h2 data-i18n="history.title">Unsere Geschichte</h2>
+        <p data-i18n="history.intro">Drei Generationen, eine Straße, ein Laden.</p>
+      </div>
+      <ol class="timeline">
+        <li>
+          <span class="t-year">1934</span>
+          <div><h3 data-i18n="history.e1t">Das Milchgeschäft</h3><p data-i18n="history.e1">Ursula Höhns Großvater eröffnet in der Voltastraße ein kleines Milchgeschäft – der Anfang von allem.</p></div>
+        </li>
+        <li>
+          <span class="t-year" data-i18n="history.e2y">Nachkriegszeit</span>
+          <div><h3 data-i18n="history.e2t">Der Laden wächst</h3><p data-i18n="history.e2">Die Familie erweitert das Geschäft: Neben frischen Lebensmitteln gibt es nun auch Zeitschriften, Hygieneartikel und Getränke.</p></div>
+        </li>
+        <li>
+          <span class="t-year">~2000</span>
+          <div><h3 data-i18n="history.e3t">Dritte Generation</h3><p data-i18n="history.e3">Ursula Höhn übernimmt den Laden. Schon als Kind begleitete sie ihren Vater auf den Markt – „Ich durfte alles probieren."</p></div>
+        </li>
+        <li>
+          <span class="t-year" data-i18n="history.e4y">Heute</span>
+          <div><h3 data-i18n="history.e4t">Wie David gegen Goliath</h3><p data-i18n="history.e4">Zwischen Discountern behauptet sich der Laden mit dem, was kein Algorithmus kann: Frische, Flexibilität und einem offenen Ohr für die Nachbarschaft.</p></div>
+        </li>
+      </ol>
+    </section>
+
+    <!-- Sortiment -->
+    <section id="sortiment" class="section section-paper">
+      <div class="section-head">
+        <h2 data-i18n="products.title">Unser Sortiment</h2>
+        <p data-i18n="products.intro">Klein im Quadratmeter, groß in der Auswahl. Und was wir nicht da haben, besorgen wir.</p>
+      </div>
+      <div class="product-grid">
+        <article class="product-card">
+          <h3 data-i18n="products.c1t">Obst & Gemüse</h3>
+          <p data-i18n="products.c1">Regional und saisonal, täglich wechselnd: im Winter Grünkohl, Kürbis und fränkische Kartoffeln, im Sommer Erdbeeren – dazu Besonderheiten wie Cime di Rapa und Palmkohl.</p>
+        </article>
+        <article class="product-card">
+          <h3 data-i18n="products.c2t">Frischetheke</h3>
+          <p data-i18n="products.c2">Käse und Wurst von zwei Metzgereien, einmal pro Woche frischer Fisch. Geflügel und Wild zu Feiertagen auf Vorbestellung.</p>
+        </article>
+        <article class="product-card">
+          <h3 data-i18n="products.c3t">Brot & Bio</h3>
+          <p data-i18n="products.c3">Frisches Sauerteigbrot aus einer Bäckerei, die noch alles selbst bäckt, dazu Bio-Molkereiprodukte und Tipo-00-Mehl für Pasta-Fans.</p>
+        </article>
+        <article class="product-card">
+          <h3 data-i18n="products.c4t">Entdeckungen</h3>
+          <p data-i18n="products.c4">Hier liegt immer etwas, das Sie noch nicht kennen – seltene Früchte und Gemüse aus aller Welt. Das Wichtigste gibt es gratis dazu: Wissen, Tipps und Tricks zur Zubereitung.</p>
+        </article>
+        <article class="product-card">
+          <h3 data-i18n="products.c5t">Drumherum</h3>
+          <p data-i18n="products.c5">Zeitschriften (auch fremdsprachige), Reinigungsmittel, Geschenkpapier – das ganze nachbarschaftliche Sortiment eines echten Tante-Emma-Ladens.</p>
+        </article>
+        <article class="product-card">
+          <h3 data-i18n="products.c6t">Service</h3>
+          <p data-i18n="products.c6">DHL- & DPD-Paketshop, Vorbestellung von Frischware und Lieferservice in der näheren Umgebung – auf Wunsch zur vereinbarten Uhrzeit.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- Presse & Stimmen -->
+    <section id="presse" class="section">
+      <div class="section-head">
+        <h2 data-i18n="press.title">Presse & Stimmen</h2>
+        <p data-i18n="press.intro">Was Zeitung und Nachbarschaft über den Laden sagen.</p>
+      </div>
+
+      <article class="press-feature">
+        <p class="press-quote" data-i18n="press.q1">„Wie David gegen Goliath: ‚Tante-Emma-Laden' trotzt Discountern"</p>
+        <p class="press-src">Nürnberger Nachrichten / nordbayern.de, 2013</p>
+        <a class="press-link" href="https://www.nordbayern.de/franken/nuernberg/wie-david-gegen-goliath-tante-emma-laden-trotzt-discountern-1.3218647" target="_blank" rel="noopener" data-i18n="press.read">Artikel lesen →</a>
+      </article>
+
+      <div class="voices-head">
+        <span class="rating-tag"><strong>4,8 ★</strong>&nbsp;<span data-i18n="press.rating">bei 61 Google-Bewertungen</span></span>
+      </div>
+
+      <div class="voices-grid">
+        <figure class="voice-note">
+          <span class="tape" aria-hidden="true"></span>
+          <blockquote data-i18n="press.v1">„Wenn ich dort einkaufe, fühle ich mich wie im Urlaub in Spanien – nur von dort kenne ich diese kleinen Läden noch. :D"</blockquote>
+          <figcaption data-i18n="press.gsrc">Google-Rezension</figcaption>
+        </figure>
+        <figure class="voice-note">
+          <span class="tape" aria-hidden="true"></span>
+          <blockquote data-i18n="press.v2">„Frau Höhn weiß über jedes ihrer Produkte Bescheid. Nicht nur oberflächlich."</blockquote>
+          <figcaption data-i18n="press.gsrc">Google-Rezension</figcaption>
+        </figure>
+        <figure class="voice-note">
+          <span class="tape" aria-hidden="true"></span>
+          <blockquote data-i18n="press.v3">„Eine der letzten Bastionen des freundlichen Einkaufens in der Nürnberger Südstadt."</blockquote>
+          <figcaption data-i18n="press.gsrc">Google-Rezension</figcaption>
+        </figure>
+        <figure class="voice-note">
+          <span class="tape" aria-hidden="true"></span>
+          <blockquote data-i18n="press.v4">„Frau Höhn ist eine Perle in der Südstadt. Der letzte Tante-Emma-Laden mit einem super großen Angebot an Gemüse und Obst zu absolut moderaten Preisen."</blockquote>
+          <figcaption>weinloewin.de</figcaption>
+        </figure>
+        <figure class="voice-note">
+          <span class="tape" aria-hidden="true"></span>
+          <blockquote data-i18n="press.v5">„Ausgezeichneter Service – und man entdeckt immer wieder neue Produkte."</blockquote>
+          <figcaption data-i18n="press.gsrc">Google-Rezension</figcaption>
+        </figure>
+        <figure class="voice-note">
+          <span class="tape" aria-hidden="true"></span>
+          <blockquote data-i18n="press.v6">„Geh zu Höhn und freu dich schön!"</blockquote>
+          <figcaption data-i18n="press.gsrc">Google-Rezension</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- Kontakt -->
+    <section id="kontakt" class="section section-dark">
+      <div class="split">
+        <div>
+          <h2 data-i18n="contact.title">Kontakt & Anfahrt</h2>
+          <address class="contact-block">
+            <p><strong>Feinkost Höhn</strong><br>Voltastraße 48<br>90459 Nürnberg</p>
+            <p><a href="tel:+49911449408">0911 449408</a></p>
+          </address>
+          <p class="contact-hours">
+            <strong data-i18n="hours.title">Öffnungszeiten</strong><br>
+            <span data-i18n="contact.hoursLine">Mo, Di, Do: 9:00–13:30 & 15:00–18:30 · Mi: 9:00–13:30 · Fr: 9:00–18:30 · Sa: 9:00–12:30 · So geschlossen</span>
+          </p>
+          <p class="contact-note" data-i18n="contact.note">DHL- und DPD-Paketshop im Laden – Abgabe und Abholung zu den Ladenöffnungszeiten.</p>
+        </div>
+        <div class="map-wrap">
+          <iframe
+            title="Karte: Feinkost Höhn, Voltastraße 48, Nürnberg"
+            src="https://www.openstreetmap.org/export/embed.html?bbox=11.0745%2C49.4320%2C11.0850%2C49.4370&layer=mapnik&marker=49.43448%2C11.07970"
+            loading="lazy"></iframe>
+          <a class="map-link" href="https://www.openstreetmap.org/?mlat=49.43448&mlon=11.07970#map=18/49.43448/11.07970" target="_blank" rel="noopener" data-i18n="contact.mapLink">Größere Karte öffnen</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <p>© <span id="year"></span> Feinkost Höhn · Voltastraße 48 · 90459 Nürnberg</p>
+      <p class="footer-small" data-i18n="footer.tagline">Familienbetrieb in dritter Generation seit 1934.</p>
+    </div>
+  </footer>
+
+  <!-- News-Modal -->
+  <div class="modal" id="newsModal" hidden>
+    <div class="modal-backdrop" data-close></div>
+    <article class="modal-card" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <button class="modal-close" data-close aria-label="Schließen">×</button>
+      <p class="hand-note" id="modalMeta"></p>
+      <h3 id="modalTitle"></h3>
+      <div class="modal-body" id="modalBody"></div>
+    </article>
+  </div>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/marked/12.0.2/marked.min.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

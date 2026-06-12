@@ -1,0 +1,107 @@
+{
+  "nav": {
+    "news": "News",
+    "about": "About us",
+    "history": "Our story",
+    "products": "Products",
+    "press": "Press",
+    "contact": "Contact"
+  },
+  "hero": {
+    "eyebrow": "Voltastraße 48 · Nuremberg Südstadt",
+    "title1": "One of the last",
+    "title2": "corner stores",
+    "title3": "in Nuremberg.",
+    "sub": "A family business in its third generation, since 1934. Regional fruit and vegetables, a fresh-food counter, always something new to discover – and advice that deserves the name.",
+    "ctaNews": "What's new?",
+    "ctaHours": "Opening hours"
+  },
+  "hours": {
+    "title": "Opening hours",
+    "r1d": "Mon · Tue · Thu",
+    "r1t": "9:00–13:30 · 15:00–18:30",
+    "r2d": "Wed",
+    "r2t": "9:00–13:30",
+    "r3d": "Fri",
+    "r3t": "9:00–18:30",
+    "r4d": "Sat",
+    "r4t": "9:00–12:30",
+    "dhl": "+ DHL &amp; DPD parcel shop in store",
+    "r5d": "Sun",
+    "r5t": "closed"
+  },
+  "news": {
+    "title": "News from the store",
+    "intro": "What's coming in fresh this week, changed hours, little updates – handwritten like our price tags, just digital.",
+    "loading": "Loading news …",
+    "empty": "No news right now – but there's something fresh in the store every day.",
+    "error": "The news couldn't be loaded right now – just drop by the store!",
+    "more": "Read more"
+  },
+  "about": {
+    "title": "About us",
+    "p1": "Two narrow aisles, handwritten price tags, a yellow-and-white striped awning – and in the middle of it all, Ursula Höhn. She runs the store on Voltastraße in its third generation and stands behind the counter herself every day.",
+    "p2": "Several mornings a week she drives to the wholesale market and to regional farmers, compares, tastes, and only buys what convinces her. That's why our fruit and vegetable range changes with the seasons – and why we can tell you where almost everything comes from. And if you take home something unfamiliar, the tips and tricks for preparing it come along for free.",
+    "quote": "“This store really is a life's dream of mine.”",
+    "quoteSrc": "Ursula Höhn, Nürnberger Nachrichten",
+    "f1t": "Since 1934",
+    "f1": "Family business in its third generation",
+    "f2t": "Regional",
+    "f2": "Fruit & vegetables from the wholesale market and regional farmers",
+    "f3t": "Personal",
+    "f3": "Advice, pre-orders and delivery service in the neighbourhood"
+  },
+  "history": {
+    "title": "Our story",
+    "intro": "Three generations, one street, one store.",
+    "e1t": "The dairy shop",
+    "e1": "Ursula Höhn's grandfather opens a small dairy shop on Voltastraße – the beginning of everything.",
+    "e2y": "Post-war years",
+    "e2t": "The store grows",
+    "e2": "The family expands the business: alongside fresh groceries, it now also sells magazines, toiletries and beverages.",
+    "e3t": "Third generation",
+    "e3": "Ursula Höhn takes over the store. As a child she already joined her father at the market – “I was allowed to taste everything.”",
+    "e4y": "Today",
+    "e4t": "David vs. Goliath",
+    "e4": "Surrounded by discounters, the store holds its own with what no algorithm can offer: freshness, flexibility, and an open ear for the neighbourhood."
+  },
+  "products": {
+    "title": "Our products",
+    "intro": "Small in square metres, big in selection. And what we don't have, we'll get for you.",
+    "c1t": "Fruit & vegetables",
+    "c1": "Regional and seasonal, changing daily: kale, pumpkin and Franconian potatoes in winter, strawberries in summer – plus specialities like cime di rapa and cavolo nero.",
+    "c2t": "Fresh counter",
+    "c2": "Cheese and cold cuts from two butchers, fresh fish once a week. Poultry and game for the holidays on pre-order.",
+    "c3t": "Bread & organic",
+    "c3": "Fresh sourdough bread from a bakery that still bakes everything itself, plus organic dairy products and tipo-00 flour for pasta lovers.",
+    "c4t": "Discoveries",
+    "c4": "There's always something here you haven't seen before – rare fruits and vegetables from around the world. And the most important part comes free: knowledge, tips and tricks for preparing them.",
+    "c5t": "And everything else",
+    "c5": "Magazines (including foreign-language ones), cleaning supplies, gift wrap – the full neighbourly range of a true corner store.",
+    "c6t": "Services",
+    "c6": "DHL &amp; DPD parcel shop, pre-orders for fresh produce and a delivery service in the local area – at an agreed time if you like."
+  },
+  "press": {
+    "title": "Press & voices",
+    "intro": "What the local paper and the neighbourhood say about the store.",
+    "q1": "“Like David vs. Goliath: corner store defies the discounters”",
+    "read": "Read the article →",
+    "rating": "across 61 Google reviews",
+    "gsrc": "Google review",
+    "v1": "“When I go shopping there, I feel like I'm on holiday in Spain – that's the only place I still know these little shops from. :D”",
+    "v2": "“Ms Höhn knows everything about each of her products. Not just superficially.”",
+    "v3": "“One of the last bastions of friendly shopping in Nuremberg's southern district.”",
+    "v4": "“Ms Höhn is a gem of the Südstadt. The last corner store with a huge range of fruit and vegetables at absolutely fair prices.”",
+    "v5": "“Excellent service – and you keep discovering new products.”",
+    "v6": "“Go to Höhn and treat yourself!”"
+  },
+  "contact": {
+    "title": "Contact & directions",
+    "hoursLine": "Mon, Tue, Thu: 9:00–13:30 &amp; 15:00–18:30 · Wed: 9:00–13:30 · Fri: 9:00–18:30 · Sat: 9:00–12:30 · closed on Sundays",
+    "note": "DHL and DPD parcel shop in store – drop-off and pick-up during opening hours.",
+    "mapLink": "Open larger map"
+  },
+  "footer": {
+    "tagline": "Family business in its third generation since 1934."
+  }
+}
